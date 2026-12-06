@@ -24,7 +24,7 @@ Extensions come in several flavors, covering the different [types of extensions]
 - [Build-time](https://docs.meshery.io/reference/extensibility/build-time/): enable integrators to inject custom configurations, data, provider extensions, and other resources directly into the Meshery container image at build-time.
 - CLI: Helm and _kubectl_ plugins that let you create Kanvas snapshots from Helm charts, Kubernetes manifests, and the current state of your Kubernetes cluster, then upload them to Meshery.
     - [Kubectl CLI Plugin](https://docs.meshery.io/extensions/kubectl-meshsync-snapshot/)
-    - [Helm CLI Plugin](https://docs.meshery.io/extensions/helm-kanvas-snapshot/)
+    - [Helm CLI Plugin](https://docs.meshery.io/extensions/extensions/helm-snapshot/)
 - [Load Generators](https://docs.meshery.io/extensibility/load-generators): for performance characterization and benchmarking.
 - [Models](https://docs.meshery.io/extensions/models/): component-based (semantically and non-semantically meaningful) support for a broad variety of platforms, tools, and technologies.
 - [Providers](https://docs.meshery.io/extensibility/providers): for connecting to different cloud providers and infrastructure platforms.
