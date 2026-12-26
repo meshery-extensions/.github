@@ -5,7 +5,7 @@
     </div>
     <!-- Overview section -->
     <div align="center">
-        <h3>Meshery is an extensible, self-service engineering plaform for the collaborative management of cloud and cloud native infrastructure.</h3>
+        <h3>Meshery is an extensible, self-service engineering platform for the collaborative management of cloud and cloud native infrastructure.</h3>
         <h3 align="center"><a href="https://meshery.io/extensions">Browse all extensions</a></h3>
         <h5 align="center">
             <a href="https://meshery.io#getting-started">Installation</a> |
